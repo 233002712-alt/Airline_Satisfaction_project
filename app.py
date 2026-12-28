@@ -76,6 +76,7 @@ input_data = pd.DataFrame([{
 # Match the training feature order
 input_data = input_data.reindex(columns=feature_columns, fill_value=0)
 
+
 # Prediction button
 if st.button("Predict Satisfaction"):
     prediction = model.predict(input_data)[0]
@@ -86,3 +87,19 @@ if st.button("Predict Satisfaction"):
         st.success("The passenger is likely to be SATISFIED! 😊")
     else:
         st.error("The passenger is likely to be DISSATISFIED. 😞")
+
+    # Feature Importance Graph
+    st.subheader("Top 10 Important Features")
+
+    importance = pd.DataFrame({
+        "Feature": feature_columns,
+        "Importance": model.feature_importances_
+    })
+
+    importance = importance.sort_values(
+        by="Importance", ascending=False
+    ).head(10)
+
+    st.bar_chart(
+        importance.set_index("Feature")
+    )
