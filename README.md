@@ -430,17 +430,17 @@ Overall, this project provides practical experience in data exploration, preproc
 
 ---
 
-## 👨‍💻 Project Author
+## 👨‍💻 Project Authors
 
-**Samrat Anish Paul**
-**Priyanti Mohajan Prapti**
-Machine Learning Project
+**1. Samrat Anish Paul**  
+**2. Priyanti Mohajan Prapti**
 
 **Project Title:** Airline Passenger Satisfaction Prediction System
 
-**GitHub Repository:**  
-https://github.com/233002712-alt/Airline_Satisfaction_project
+### GitHub Repositories
 
----
+**Samrat Anish Paul:**  
+[https://github.com/233002712-alt/Airline_Satisfaction_project](https://github.com/233002712-alt/Airline_Satisfaction_project)
+
 
 ⭐ If you find this project interesting, feel free to explore the repository!
